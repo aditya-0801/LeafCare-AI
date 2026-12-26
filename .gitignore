@@ -1,0 +1,7 @@
+users.db
+*.pyc
+__pycache__/
+app_backup.py
+app_before_redesign.py
+.ipynb_checkpoints/
+PlantVillage-Dataset/
